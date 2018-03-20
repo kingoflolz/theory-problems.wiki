@@ -1,0 +1,1 @@
+This is a wiki for random ideas about stuff
